@@ -1,265 +1,259 @@
-# OPSSAPP – Privacy Policy
-
-**Last Updated:** 29/11/2025  
-**App Name:** OPSSAPP  
-**Company:** DubaiAC / Dubai Electromechanical Works Co. (L.L.C.)
 
 ---
 
-## 1. Introduction
+# **OPSSAPP – Privacy Policy**
 
-OPSSAPP is an internal workforce and operations management application used exclusively by authorized employees of DubaiAC (L.L.C.).  
+**Last Updated:** 09/12/2025
+**App Name:** OPSSAPP
+**Company:** **ZestyBeanz Technologies Private Limited**
+**Contact Email:** mobileapps@zbeanztech.com
+**Contact Person:** Lijesh Parat (+91 8593972889)
+
+---
+
+## **1. Introduction**
+
+OPSSAPP is a workforce and operations management mobile application developed by **ZestyBeanz Technologies Private Limited**.
 This Privacy Policy explains how the app collects, uses, and protects your information.
 
-The app is used by internal employee roles, including:
+The app supports a wide range of employee roles such as:
 
-- Technicians  
-- Supervisors  
-- Admins  
-- Employees  
+* Technicians
+* Supervisors
+* Managers
+* Admin teams
+* Field employees
 
-There is **no public signup**. All accounts are created and managed by the company through the Odoo backend system.
+User accounts are created by organizations that subscribe to our ERP services. There is **no public self-registration** inside the app.
 
-OPSSAPP does **not** sell, share, or use your data for advertising or commercial third-party purposes.
+OPSSAPP does **not** sell, share, or use any personal data for advertising or third-party marketing.
 
 ---
 
-## 2. Information We Collect
+## **2. Information We Collect**
 
-### 2.1 Location Information (GPS)
+### **2.1 Location Information (GPS)**
 
-The app collects location **only when you perform specific actions**:
+The app collects location **only when users perform specific actions**, such as:
 
-- Check-In  
-- Check-Out  
+* Check-In
+* Check-Out
 
-The app collects:
+Data collected includes:
 
-- Latitude  
-- Longitude  
-- Place name (basic text label)
+* Latitude
+* Longitude
+* Basic place label
 
 The app does **not**:
 
-- Track your location in the background  
-- Collect continuous movement  
-- Perform reverse geolocation  
-- Store detailed location history  
+* Collect background location
+* Track continuous movement
+* Perform reverse geolocation
+* Store long-term detailed location history
 
-This information is collected only to verify attendance and job location.
-
----
-
-### 2.2 Device Information
-
-**OPSSAPP does NOT collect or store any device information.**
-
-We do not access:
-
-- Device ID  
-- IMEI  
-- Device model  
-- Operating system  
-- App version  
-- Hardware identifiers  
-
-Your access is verified solely using company-provided login credentials.
+This location data is used strictly for attendance verification and workflow accuracy.
 
 ---
 
-### 2.3 User Login Information
+### **2.2 Device Information**
 
-There is **no sign-up option**.  
-All employee accounts are created internally by the company using Odoo ERP.
+OPSSAPP **does not** collect or store:
 
-We collect and store:
+* Device ID
+* IMEI
+* Android ID
+* Model name
+* Hardware identifiers
+* OS version
 
-- Username  
-- Employee ID  
-- Role (technician / supervisor / admin / employee)
-
-Password changes (if needed) are managed internally by HR/Admin.
-
----
-
-### 2.4 Attendance Data
-
-When using the attendance module, we store:
-
-- Check-in timestamp  
-- Check-out timestamp  
-- Location (lat/lng/place)  
-- Calculated work hours  
-
-This helps the company maintain accurate attendance records.
+Authentication is performed only using login credentials provided by the organization.
 
 ---
 
-### 2.5 Leave Management Data
+### **2.3 User Login Information**
 
-When an employee applies for leave, the app stores:
+User accounts are created by each subscribing organization.
+Collected and stored:
 
-- Leave type (annual/sick/unpaid/emergency/etc.)  
-- From and to dates  
-- Reason/notes  
-- Status (pending/approved/rejected)
+* Username
+* Employee ID
+* User role
 
----
-
-### 2.6 Task & Work Data
-
-To support workflow operations, the app stores:
-
-- Assigned tasks  
-- Task timer start/stop  
-- Work duration  
-- Timesheet logs  
-- Before/After checklist answers  
-- Technician remarks  
-- Observations  
-
-This data is required for job management and reporting.
+Passwords and authentication activities are managed internally by the organization’s administrator.
 
 ---
 
-### 2.7 Tools & Materials Data
+### **2.4 Attendance Data**
 
-The app may store:
+When using attendance features, we store:
 
-- Tools received/returned  
-- Serial numbers  
-- Material received/delivered  
-- Timestamp of each action  
+* Check-in time
+* Check-out time
+* Location at the time of attendance
+* Work duration
 
-This helps track usage and movement of tools and materials.
-
----
-
-### 2.8 File Access (Photos/Documents)
-
-The app allows employees to upload:
-
-- Task photos  
-- Proof of work  
-- Documents  
-- Material receipts  
-- Checklist images  
-
-Files are uploaded **only when you choose them**.  
-The app never accesses files automatically.
+This enables organizations to maintain accurate time records.
 
 ---
 
-## 3. How We Use Your Information
+### **2.5 Leave Management Data**
 
-Your data is used solely for internal operational purposes, including:
+If users apply for leave, the following information is stored:
 
-- Attendance tracking  
-- Leave management  
-- Task assignment and monitoring  
-- Timesheet generation  
-- Workflow automation  
-- Tool & material tracking  
-- Improving app functionality and security  
-
-We **never** use your data for:
-
-- Advertising  
-- Selling to third parties  
-- External analytics  
-- Marketing  
+* Leave type
+* Dates requested
+* Reason or note
+* Approval status
 
 ---
 
-## 4. Permissions Used
+### **2.6 Task & Work Data**
 
-| Permission         | Why We Use It |
-|--------------------|----------------|
-| **Location (GPS)** | To record Check-In and Check-Out location (lat/lng/place) |
-| **Camera**         | To capture work images and checklist photos |
-| **Storage/Files**  | For uploading optional documents or photos |
-| **Internet**       | To sync data with internal company systems (Odoo) |
+For workflow and operations management, we collect:
 
-Permissions are requested only when needed.
-
----
-
-## 5. Data Storage & Security
-
-All data is stored on secure servers operated internally by DubaiAC and connected to the company’s Odoo ERP system.
-
-Security measures include:
-
-- Encrypted HTTPS communication  
-- Role-based access control  
-- Activity logging  
-- Restricted admin-level access  
-
-Only authorized employees or managers can access relevant data.
+* Assigned task details
+* Task status updates
+* Timer start/stop times
+* Work duration
+* Checklist responses
+* Photos uploaded by users
+* Observations and notes
 
 ---
 
-## 6. Data Sharing
+### **2.7 Tools & Materials Data**
 
-Your information is **not shared with any third-party** providers for marketing or analytics.
+If used by the organization, the app stores:
 
-Data is shared **only within DubaiAC** departments for legitimate business purposes:
-
-- HR  
-- Supervisors  
-- Managers  
-- Administration  
-
-No external organization receives your personal or operational data.
+* Tools issued or returned
+* Serial numbers
+* Material movement
+* Timestamps
 
 ---
 
-## 7. Data Retention
+### **2.8 File Access (Photos/Documents)**
 
-Data is retained as long as necessary for:
+Users may upload:
 
-- Employment requirements  
-- Legal compliance  
-- Internal reporting  
-- Operations history  
+* Work images
+* Task documents
+* Receipts
+* Checklist photos
 
-After employee separation, certain records may remain archived for business or regulatory reasons.
-
----
-
-## 8. Employee Rights
-
-Employees may contact HR/Admin to request:
-
-- Access to their stored data  
-- Correction of inaccurate information  
-- Deactivation of their account  
-
-Some records may be retained as required by company policy.
+Files are accessed **only when a user manually selects them**.
+The app never scans or accesses files automatically.
 
 ---
 
-## 9. Children’s Privacy
+## **3. How We Use Your Information**
 
-This app is strictly for authorized employees (18+).  
-It is not intended for children or general consumers.
+Data collected through OPSSAPP is used exclusively to:
+
+* Manage attendance and timesheets
+* Support task assignment and completion
+* Enable leave workflows
+* Track tools and materials
+* Improve operational accuracy
+* Generate performance reports
+
+We **do not** use data for:
+
+* Advertising
+* Third-party marketing
+* Sale of data
+* External analytics
+
+---
+
+## **4. Permissions Used**
+
+| Permission         | Purpose                                |
+| ------------------ | -------------------------------------- |
+| **Location (GPS)** | To record Check-In/Check-Out positions |
+| **Camera**         | To capture work-related photos         |
+| **Storage/Files**  | For manual uploads of documents/photos |
+| **Internet**       | To sync with ERP systems and APIs      |
+
+Permissions are requested only when required.
 
 ---
 
-## 10. Changes to This Policy
+## **5. Data Storage & Security**
 
-We may update this policy to reflect changes in app functionality or legal requirements.  
-Updated versions will be provided through internal communication or GitHub hosting.
+All data is stored on secure servers used by subscribing organizations, connected with their ERP systems.
+
+Security features include:
+
+* Encrypted HTTPS communication
+* Role-based access
+* Activity monitoring
+* Limited administrative access
+
+Only authorized organization personnel can access relevant data.
+
+---
+
+## **6. Data Sharing**
+
+We do **not** share any data with external third parties.
+
+Data is accessible only to the subscribing organization for legitimate operational purposes.
+
+No data is provided to:
+
+* Advertisers
+* Analytics networks
+* External vendors
 
 ---
 
-## 11. Contact Us
+## **7. Data Retention**
 
-**DubaiAC (L.L.C.)**  
-📱 Mobile: +971 50 640 9070  
-☎ Landline: +971 4 339 5933  
-📧 Email: mail@dubaiac.com  
+Data is retained as long as required for:
 
-For any privacy-related questions or concerns, contact the above.
+* Organizational operations
+* Regulatory compliance
+* Workflow history
+
+Organizations may maintain archived records after employee deactivation, based on policy or legal requirements.
 
 ---
+
+## **8. User Rights**
+
+Users may contact their organization’s administrator to request:
+
+* Review of their stored data
+* Correction of information
+* Deactivation of accounts
+
+Some records may be retained where required by policies or regulations.
+
+---
+
+## **9. Children’s Privacy**
+
+OPSSAPP is designed for adults (18+).
+It is not intended for children and does not target minors.
+
+---
+
+## **10. Updates to This Policy**
+
+This policy may be updated periodically.
+Revised versions will be made available through our website or hosting platform (e.g., GitHub).
+
+---
+
+## **11. Contact Us**
+
+For any privacy-related concerns, you may contact:
+
+**ZestyBeanz Technologies Private Limited**
+📧 Email: mobileapps@zbeanztech.com
+📞 Phone: +91 8593972889
+
+---
+
